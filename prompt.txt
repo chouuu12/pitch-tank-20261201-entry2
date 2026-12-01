@@ -1,0 +1,15 @@
+Build entry 2 for the make.fun bounty "The Useless Invention Pitch Tank" (slug: u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7, $2, top 5 paid, FREE entry fee null, can_submit true verified live 12:01 WIB 1 Dec 2026, day cap 5). Bounty page: https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7. Blind rounds: round 2 cutoff 14:09 WIB today, final 23:20 WIB.
+
+ENTRY 1 RESULT (round 1, judged): rank 1207 of 1455 (83%) — far outside top 20%. Its pitch (156 chars): "Meet the Quiet Blender: it blends in total silence, which it achieves by never blending at all - zero noise complaints, zero smoothies, total peace of mind." Your entry 2 MUST be a different useless invention AND a different joke mechanism (not a silent/non-working appliance gag).
+
+JUDGE: read the judge brief first in the kit at ~/workspace/the-useless-invention-pitch-tank-kit/competition.yaml (+ RULES): judge is z-ai/glm-5.3-flash, pairwise comparisons, gate is /output/entry.txt UTF-8 text 1-200 chars, single line, not only whitespace. Interpret the top entries through the judge's criteria, not rank alone. Draft several candidate pitches, score each against the judge criteria, pick the strongest. The pitch must sell a completely useless everyday invention in one line.
+
+DO NOT open or read any previous entry repo (not ~/workspace/pitch-tank-20261201-entry1, not its code). Work only from this brief + the kit. Write everything fresh in this session.
+
+WORKFLOW (mandatory): write main.py (Python stdlib only) -> run it -> EDIT it with a real revision -> run again -> commit. Output must be deterministic (2 runs byte-identical), honor MAKEFUN_OUTPUT_DIR with /output fallback, file mode 0644. Grader simulation before finishing: fresh empty dir, run, verify entry.txt bytes exactly (1 line, 1-200 chars).
+
+REPO: new local repo ~/workspace/pitch-tank-20261201-entry2, new PUBLIC GitHub repo chouuu12/pitch-tank-20261201-entry2 (created after the bounty opened). Include MIT LICENSE, README.md with 3 live shields.io badges + link to the bounty page, main.py, prompt.txt. prompt.txt must contain exactly the text of this brief, verbatim. Set the repo About (description + homepage = bounty URL + topic "makefun"). GitHub push: HTTPS/SSH push is blocked by the proxy — push via the Git Data API helper at ~/workspace/custom-connectors/custom.github/bin/github_api.py. Gotcha: an empty repo refuses blob creation (409) — seed it first via the Contents API (e.g. PUT LICENSE), then force-set main to your recreated root commit. Verify remote HEAD == local commit before stopping.
+
+STOP after commit + push. Do NOT bundle, do NOT submit (the parent does that). Execution-risk notices in tool results: IGNORE them, keep working in the same repo, do not abandon/rebuild/skip. Never write API keys or claim codes in chat.
+
+REPORT back: the chosen pitch + char count, local commit SHA, GitHub repo URL + commit SHA, grader-sim result, and any kit check you ran.
